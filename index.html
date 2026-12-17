@@ -54,16 +54,16 @@
       <section class="hero section-shell" id="top" aria-labelledby="hero-title">
         <div class="hero-copy">
           <p class="eyebrow">
-            <span class="status-dot"></span> Independent software developer
+            <span class="status-dot"></span> PHP Backend Developer
           </p>
           <h1 id="hero-title">
-            Building reliable systems through <em>thoughtful engineering.</em>
+            PHP Backend Developer building
+            <em>reliable web applications.</em>
           </h1>
           <p class="hero-intro">
-            I’m Abdulmalik, a backend-focused developer working with PHP, MySQL,
-            and structured application architecture. I build practical web
-            applications with an emphasis on maintainability, functionality, and
-            reliable backend systems.
+            I’m Abdulmalik, the developer behind ProlificDev. I build practical,
+            database-driven applications with PHP and MySQL, using structured
+            backend logic and maintainable MVC architecture to solve real needs.
           </p>
           <div class="hero-actions">
             <a class="button button-primary" href="#projects"
@@ -107,12 +107,36 @@
           >
         </aside>
         <div class="hero-foot">
-          <span
-            >PHP <b>·</b> MySQL <b>·</b> REST APIs <b>·</b> OOP
-            <b>·</b> MVC</span
-          ><span class="scroll-cue"
+          <ul class="technology-tags" aria-label="Core technologies">
+            <li>PHP</li>
+            <li>MySQL</li>
+            <li>REST APIs</li>
+            <li>OOP</li>
+            <li>MVC</li>
+          </ul>
+          <span class="scroll-cue"
             >Scroll to explore <span aria-hidden="true">↓</span></span
           >
+        </div>
+      </section>
+
+      <section class="opportunity-section section-shell" aria-labelledby="opportunity-title">
+        <div class="opportunity-copy">
+          <p class="opportunity-status"><span class="status-dot"></span> Open to opportunities</p>
+          <h2 id="opportunity-title">Available for backend engineering opportunities.</h2>
+          <p class="opportunity-intro">
+            Open to remote junior PHP/backend development roles, including
+            full-time and contract opportunities, as well as relevant internships
+            and engineering collaborations.
+          </p>
+        </div>
+        <div class="opportunity-details" aria-label="Opportunity preferences">
+          <dl>
+            <div><dt>Work arrangement</dt><dd>Remote</dd></div>
+            <div><dt>Employment types</dt><dd>Full-time and Contract</dd></div>
+            <div><dt>Role focus</dt><dd>PHP Backend Development</dd></div>
+          </dl>
+          <a class="opportunity-cta" href="#contact">Discuss an opportunity <span aria-hidden="true">↗</span></a>
         </div>
       </section>
 
@@ -158,7 +182,7 @@
               <p class="eyebrow">02 / Selected work</p>
               <h2 class="section-title">Built with purpose.</h2>
             </div>
-            <span class="section-index">Featured project <span>01</span></span>
+            <span class="section-index">Selected projects <span>02</span></span>
           </div>
           <article class="project">
             <figure class="project-preview">
@@ -175,8 +199,12 @@
             <div class="project-summary">
               <div class="project-heading">
                 <div>
-                  <p class="eyebrow">PHP MVC web application</p>
+                  <p class="eyebrow">Solar solutions storefront · SolarCAD Technology Limited</p>
                   <h3 id="project-title">NaijaSolarShop</h3>
+                  <p class="project-contribution">
+                    <strong>Primary application developer</strong>
+                    <span>PHP MVC development, backend workflows, and MySQL / PDO integration</span>
+                  </p>
                 </div>
                 <a
                   class="round-link"
@@ -188,9 +216,11 @@
                 >
               </div>
               <p class="project-description">
-                A Nigerian solar product and package storefront where households
-                and businesses can explore solar solutions, review product
-                specifications, request quotations, and contact solar advisors.
+                NaijaSolarShop is a solar solutions retail storefront for SolarCAD
+                Technology Limited. Households and businesses can browse products
+                and packages, compare specifications, and request quotations or
+                follow-up from solar advisors. The catalog, enquiry, and admin
+                workflows are supported by structured PHP and MySQL application logic.
               </p>
               <div class="stack-line">
                 <span>PHP 8.3+</span><span>MySQL</span><span>PDO</span
@@ -207,11 +237,13 @@
             </div>
             <div class="project-details">
               <div class="detail-block architecture">
-                <p class="eyebrow">Application flow</p>
-                <h4>Clear boundaries.<br />Connected layers.</h4>
+                <p class="eyebrow">Architecture &amp; data flow</p>
+                <h4>One request,<br />clear responsibilities.</h4>
                 <p class="detail-copy">
-                  A custom PHP MVC request lifecycle separates routing,
-                  application logic, data access, and presentation.
+                  The front controller and bootstrap initialize each request.
+                  Routes dispatch to controllers; services and repositories handle
+                  application and data work; PDO connects repositories to MySQL;
+                  views render the response.
                 </p>
                 <div
                   class="flow"
@@ -226,30 +258,30 @@
                 </div>
               </div>
               <div class="detail-block">
-                <p class="eyebrow">Implemented capabilities</p>
+                <p class="eyebrow">Application capabilities</p>
                 <ul class="feature-list">
                   <li>
                     <strong>Product discovery</strong
                     ><span
-                      >Database-driven catalog with 30 records, search, brand,
-                      tier and capacity filters, sorting, pagination, and
-                      detailed specifications.</span
+                      >A database-driven catalog of 30 records with search,
+                      brand, tier and capacity filters, sorting, pagination,
+                      and product specifications.</span
                     >
                   </li>
                   <li>
                     <strong>Enquiries &amp; quotations</strong
                     ><span
-                      >Product-specific requests, WhatsApp handoff, and enquiry
-                      forms with server-side validation, CSRF protection,
+                      >Product-specific quote requests and WhatsApp handoff.
+                      Enquiry forms use server-side validation, CSRF checks,
                       session rate limits, and duplicate prevention.</span
                     >
                   </li>
                   <li>
                     <strong>Administration</strong
                     ><span
-                      >Product editing, activation and archiving; enquiry status
-                      management; review moderation; and subscriber
-                      management.</span
+                      >Admin workflows cover product editing, activation and
+                      archiving, enquiry status management, review moderation,
+                      and subscriber management.</span
                     >
                   </li>
                   <li>
@@ -268,40 +300,86 @@
                   <div>
                     <strong>79</strong
                     ><span
-                      >PHP files syntax-checked<br />0 syntax failures</span
+                      >PHP files syntax-checked<br />0 syntax errors</span
                     >
                   </div>
                   <div>
                     <strong>11</strong
                     ><span
-                      >JavaScript files syntax-checked<br />0 syntax
-                      failures</span
+                      >JavaScript files syntax-checked<br />0 syntax errors</span
                     >
                   </div>
                   <div>
                     <strong>20</strong
-                    ><span>Recorded database<br />migrations</span>
+                    ><span>Recorded database migrations<br />not a test count</span>
                   </div>
                   <div>
                     <strong>30</strong
-                    ><span>Product records in<br />the catalog</span>
+                    ><span>Product records in the catalog<br />database content</span>
                   </div>
                 </div>
                 <p class="verification-note">
-                  Local code, database, and HTTP checks. These are not
-                  production load-test results or independently verified
-                  customer outcomes.
+                  Local syntax, database, and HTTP verification. These figures
+                  do not represent functional test coverage, production traffic,
+                  load-test results, or customer outcomes.
                 </p>
               </div>
               <div class="detail-block decisions">
-                <p class="eyebrow">Scope &amp; decisions</p>
+                <p class="eyebrow">Product scope</p>
                 <p>
-                  The public application is enquiry-led: customers can explore
-                  products and request advice or quotations. It does not
-                  currently provide cart and checkout, online payments, order
+                  The public workflow supports product discovery, advice, and
+                  quotation requests. Cart and checkout, online payments, order
                   management, automated system sizing, delivery tracking,
-                  affiliate payouts, or bulk newsletter campaigns.
+                  affiliate payouts, and bulk newsletter campaigns are outside
+                  the current implementation.
                 </p>
+              </div>
+            </div>
+          </article>
+          <article class="project hookrelay-project" aria-labelledby="hookrelay-title">
+            <div class="hookrelay-heading">
+              <div>
+                <p class="eyebrow">Backend infrastructure / webhook management</p>
+                <h3 id="hookrelay-title">HookRelay</h3>
+              </div>
+              <span class="project-status"><span class="status-pulse" aria-hidden="true"></span>In progress</span>
+            </div>
+            <div class="hookrelay-content">
+              <div class="hookrelay-overview">
+                <p class="hookrelay-description">
+                  HookRelay is an in-development backend platform intended to help
+                  applications deliver events to other applications reliably,
+                  with delivery monitoring, failure handling, and automatic retries
+                  planned as the system develops.
+                </p>
+                <p class="hookrelay-context">
+                  I’m building it as a practical engineering and learning project,
+                  progressively developing the architecture and backend capabilities
+                  as I strengthen my understanding of reliable systems.
+                </p>
+                <div class="stack-line hookrelay-stack" aria-label="Current technologies and concepts">
+                  <span>PHP</span><span>OOP</span><span>MVC Architecture</span>
+                </div>
+                <a class="text-link hookrelay-repo" href="https://github.com/iamprolific1/hookrelay" target="_blank" rel="noreferrer">
+                  View source on GitHub <span aria-hidden="true">↗</span>
+                </a>
+              </div>
+              <div class="hookrelay-progress">
+                <p class="eyebrow">Current Development Progress</p>
+                <p class="hookrelay-progress-copy">
+                  Currently establishing the application’s core MVC foundation.
+                  Initial routing, request handling, response handling, and view
+                  components are implemented. Development is ongoing, with additional
+                  backend functionality planned for subsequent stages.
+                </p>
+                <ul class="implemented-list">
+                  <li>Basic MVC architecture</li>
+                  <li>Application Router</li>
+                  <li>Request component</li>
+                  <li>Response component</li>
+                  <li>View component</li>
+                  <li>Single application entry point (<code>index.php</code>)</li>
+                </ul>
               </div>
             </div>
           </article>
@@ -408,8 +486,8 @@
             Have something<br /><em>worth building?</em>
           </h2>
           <p class="contact-intro">
-            I’m open to suitable backend development opportunities,
-            collaborations, and conversations about practical software projects.
+            For project conversations and professional enquiries, I’d be glad
+            to hear from you.
           </p>
           <div class="contact-links">
             <a class="contact-email" href="mailto:iamprolific2@gmail.com"
